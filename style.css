@@ -1,0 +1,14 @@
+body{
+    font-family: Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    text-align:center;
+    border:1px solid #ccc;
+    padding:20px;
+    border-radius:10px;
+}
